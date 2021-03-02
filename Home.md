@@ -5,4 +5,4 @@ Wikis documenting for this project are...
 2. [MVP List](https://github.com/RyanGC93/Worldly/wiki/Most-Viable-Product)
 3. [User Stories](https://github.com/RyanGC93/Worldly/wiki/User-Stories)
 4. [Backend Routes](https://github.com/RyanGC93/Worldly/wiki/Backend-Routes)
-5. [](https://github.com/RyanGC93/Worldly/wiki/Redux-Store)
+5. [Redux Store](https://github.com/RyanGC93/Worldly/wiki/Redux-Store)
