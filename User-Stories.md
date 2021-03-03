@@ -319,12 +319,15 @@ As a logged in user, I want to be able to unbook an event as long as it is 48hrs
 
 -   Where will all the reviews be shown for a event?
     -   On that event card
+    -   The reviews will be displayed as an average of all reviews of the event
+  
 
 ### Acceptance Criteria
 
 1. Given that I am a logged in user
     - When I navigate to a event detail page
     - Then I will be able to see all comments made on a events. 
+    - I will be able to see an average of all the reviews on the event
 
 </div>
 <div class='spacer'></div>
