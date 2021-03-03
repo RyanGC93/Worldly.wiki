@@ -48,8 +48,8 @@
 | ownerId                         | integer              | **FK**               |                      | false                |
 | description                     | text                 |                      |                      | false                |
 | attendance                      | varchar(100)         |                      |                      | false                |
-| location                        | point(long,lat)      | **FK**               |                      | false                |
-| cost                            | integer              | **FK**               |                      | false                |
+| location                        | point(long,lat)      |                      |                      | false                |
+| cost                            | integer              |                      |                      | false                |
 | created_at                      | timestamp            |                      |  current_timestamp   | false                |
 | updated_at                      | time stamp           |                      |  current_timestamp   | false                |
 
