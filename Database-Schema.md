@@ -47,7 +47,6 @@
 | **id**                          | **serial**           | **PK**               |                      | false                | 
 | ownerId                         | integer              | **FK**               |                      | false                |
 | description                     | text                 |                      |                      | false                |
-| photoURLs                       | text [ ]             |                      |                      | false                |
 | attendance                      | varchar(100)         |                      |                      | false                |
 | location                        | point(long,lat)      | **FK**               |                      | false                |
 | cost                            | integer              | **FK**               |                      | false                |
@@ -61,7 +60,22 @@
 </div>
 <div class='spacer'> </div>
 
+# `PhotoGallery`
+<div class='header'>table</div>
 
+| Column Name                     | Data Type            | Details              | Default              | Nullable             |
+| ------------------------------- | -------------------- | -------------------- |--------------------  |--------------------  |
+| **id**                          | **serial**           | **PK**               |                      | false                | 
+| eventId                         | integer              | **FK**               |                      | false                |
+| description                     | text                 |                      |                      | false                |
+| url                             | varchar(100)         |                      |                      | false                |
+
+<div class='header'>associations</div>
+
+
+- `eventId` references (belongs to) `Event.id`
+</div>
+<div class='spacer'> </div>
 
 
 <div class='container'>
@@ -96,16 +110,14 @@
 | ------------------------------- | -------------------- | -------------------- |--------------------  |--------------------  |
 | **id**                          | **serial**           | **PK**               |                      | false                |  
 | userId                          | integer              | **FK**               |                      | false                |
-| eventId                         | integer              | **FK**               |                      | false                |
-| date                            | date                 |                      |                      | false                |
-| time                            | time with time zone  |                      |                      | false                |
+| timeSlot                        | integer              | **FK**               |                      | false                |
 | created_at                      | timestamp            |                      |  current_timestamp   | false                |
 | updated_at                      | time stamp           |                      |  current_timestamp   | false                |
 
 <div class='header'>associations</div>
 
 - `userId` references (belongs to) `Users.id`
-- `eventId` references (belongs to) `Events.id`
+- `timeSlot` references (belongs to) `Event_Offerings.id`
 </div>
 <div class='spacer'> </div>
 
