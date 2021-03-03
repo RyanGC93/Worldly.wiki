@@ -8,6 +8,7 @@
 
 **As an unauthorized user, I want to be able to create an account, so that I can use the application's services.**
 
+
 ### **Questions**
 
 -   Will the user enter a username and an email to signup?
@@ -129,7 +130,7 @@
 
 ## Demo User
 
-As a prospective user who wants to demo the functionality of Instantaneous Gramme, I want access as a demo user by a single click on the splash page.
+As a prospective user who wants to demo the functionality of Worldly, I want access as a demo user by a single click on the splash page.
 
 ### **Questions**
 
