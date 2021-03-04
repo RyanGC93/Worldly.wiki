@@ -17,8 +17,7 @@
 | user_name                        | varchar(30)          | unique               |                      | false                | 
 | email                           | varchar(255)         | unique               |                      | false                |  
 | phone_number                     | varchar(15)          |                      |                      | false                |  
-| bio                       | text(200)            |                      | "" (empty string)    | false                | 
-| isEmbassador                    | boolean              |                      | false                | false                |                    
+| bio                       | text(200)            |                      | "" (empty string)    | false                |                
 | mileage                         | integer              |                      | 0                    | false                | 
 | hashedPassword                  | varchar(60)          |                      |                      | false                | 
 
@@ -34,7 +33,24 @@
 
 
 
+<div class='spacer'> </div>
 
+<div class='container'>
+
+# `Ambassador` 
+
+<div class='header'>table</div>
+
+|  Column Name                    | Data Type            | Details              | Default              | Nullable             |
+| ------------------------------- | -------------------- |--------------------  |--------------------  |--------------------  |
+| **id**                          | serial               | **PK**               |                      | false                | 
+| user_id                         | integer              | **FK**               |                      | false                | 
+
+
+<div class='header'>associations</div>
+
+- `Ambassador` hasMany `Events` via `Events.ambassador_id`
+- `user_id` belongs to `users.id`
 
 
 <div class='container'>
@@ -45,7 +61,7 @@
 | Column Name                     | Data Type            | Details              | Default              | Nullable             |
 | ------------------------------- | -------------------- | -------------------- |--------------------  |--------------------  |
 | **id**                          | **serial**           | **PK**               |                      | false                | 
-| owner_id                         | integer              | **FK**               |                      | false                |
+| ambassador_id                         | integer              | **FK**               |                      | false                |
 | description                     | text                 |                      |                      | false                |
 | cost                            | integer              |                      |                      | false                |
 | created_at                      | timestamp            |                      |  current_timestamp   | false                |
