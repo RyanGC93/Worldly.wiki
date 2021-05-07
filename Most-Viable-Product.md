@@ -1,5 +1,3 @@
-<div class='title'>Most Viable Product</div>
-
 
 # Feature List
 
